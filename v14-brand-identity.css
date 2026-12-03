@@ -1,0 +1,29 @@
+
+/* V14 / Source-authentic presentation */
+.case-halo .halo-case-visual{display:flex;align-self:stretch;flex-direction:column;justify-content:flex-start;min-height:490px;overflow:hidden;padding:0;border:1px solid rgba(168,148,245,.32);background:#0c1028;box-shadow:none}
+.halo-case-head{display:flex;align-items:center;gap:14px;padding:24px 26px 22px;background:linear-gradient(100deg,#111533,#161132 65%,#1e163c);border-bottom:1px solid rgba(173,151,249,.2)}
+.halo-case-head>img{width:58px;height:58px;object-fit:contain;filter:drop-shadow(0 0 10px rgba(142,123,255,.33));flex-shrink:0}
+.halo-case-identity{display:flex;flex-direction:column;gap:5px}
+.halo-case-kicker{font:600 10px/1.5 'JetBrains Mono',monospace;color:#b6a5e8;letter-spacing:.12em}
+.halo-case-identity>strong{font:600 clamp(18px,1.7vw,24px)/1.2 'Space Grotesk',sans-serif;color:#f2efff;letter-spacing:-.02em}
+.case-halo .halo-archive-media{position:relative;flex:1;min-height:300px;display:flex;align-items:stretch;justify-content:stretch;overflow:hidden;background:#11182f}
+.case-halo .halo-archive-media img{display:block;order:0;width:100%;height:100%;min-height:300px;max-height:none;object-fit:cover!important;object-position:50% 50%;background:transparent!important;filter:none}
+.halo-case-foot{display:flex;gap:15px;justify-content:space-between;align-items:center;flex-wrap:wrap;padding:17px 26px 20px;background:#0b1026}
+.halo-case-foot span{font:600 10px/1.55 'JetBrains Mono',monospace;letter-spacing:.065em;color:#aea8c8}
+.halo-case-foot a{font:600 12px/1.5 Inter,sans-serif;text-decoration:underline;text-underline-offset:4px;color:#d8ccff}
+.halo-case-foot a:hover,.halo-case-foot a:focus-visible{color:#fff}
+/* Show verified logos more prominently without changing their marks. */
+.product-card[data-logo-source=approved] .product-identity{gap:11px;max-width:100%;align-items:center}
+.product-card[data-logo-source=approved] .product-mark{width:clamp(36px,3.1vw,51px);height:clamp(36px,3.1vw,51px);object-fit:contain;border-radius:9px;flex:none;box-shadow:0 4px 14px rgba(0,0,0,.22)}
+.product-card.featured-card[data-logo-source=approved] .product-mark{width:62px;height:62px}
+.product-card[data-product=halo] .product-mark{width:66px!important;height:66px!important;box-shadow:none!important;border-radius:0!important}
+.product-card[data-logo-source=unverified] .product-identity>strong{letter-spacing:-.05em}
+.product-card[data-logo-source=approved] .product-identity>strong{text-shadow:0 2px 12px rgba(0,0,0,.55)}
+.detail-brandmark{object-fit:contain;image-rendering:auto}
+.detail-evidence-visual .halo-full-archive-link{display:block;padding:11px 10px;color:#b9acec;font:600 12px/1.6 Inter,sans-serif;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:1050px){.case-halo .halo-case-visual{min-height:390px}.case-halo .halo-archive-media{min-height:280px}}
+@media(max-width:760px){.case-halo .halo-case-visual{min-height:0}.case-halo .halo-archive-media{aspect-ratio:1.5;min-height:0}.case-halo .halo-archive-media img{min-height:0}.halo-case-head{padding:17px 19px}.halo-case-foot{padding:14px 19px}.product-card:not(.featured-card)[data-logo-source=approved] .product-mark{width:35px;height:35px}}
+@media(max-width:440px){.halo-case-head>img{width:45px;height:45px}.halo-case-identity>strong{font-size:17px}.case-halo .halo-archive-media{aspect-ratio:1.35}.product-card.featured-card[data-logo-source=approved] .product-mark{width:48px;height:48px}.product-card:not(.featured-card)[data-logo-source=approved] .product-mark{width:27px;height:27px}.product-card[data-logo-source=approved] .product-identity{gap:7px}}
+/* Keep approved Halo symbol at the left of the title; inherited image ordering affected this header. */
+.halo-case-head>img{order:0!important}
+.halo-case-head>.halo-case-identity{order:1}

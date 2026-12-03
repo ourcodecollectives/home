@@ -1,0 +1,4 @@
+# STAGING DEFAULT: keep unapproved policy drafts out of search results.
+# Replace with a production crawl policy only after legal, contact and domain approval.
+User-agent: *
+Disallow: /

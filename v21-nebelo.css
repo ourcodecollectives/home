@@ -1,0 +1,28 @@
+/* V21: Nebelo official purple identity. Image is owner-provided and not edited. */
+.product-grid .product-card[data-product="nebelo"] { --product-color:#b386ff; background:#190847; }
+.product-grid .product-card[data-product="nebelo"] .product-visual {
+  width:100%; height:100%; object-fit:contain; object-position:center center;
+  background:radial-gradient(ellipse at 50% 43%,#421080 0%,#200650 65%,#140337 100%);
+  filter:none; transform:none;
+}
+.product-grid .product-card[data-product="nebelo"]:hover .product-visual,
+.product-grid .product-card[data-product="nebelo"]:focus-visible .product-visual {transform:scale(1.025)}
+.product-grid .product-card[data-product="nebelo"] .product-scrim {
+  background:linear-gradient(180deg,rgba(16,3,48,.43) 0%,rgba(16,3,48,0) 28%,rgba(16,3,48,.27) 52%,rgba(7,2,30,.96) 100%);
+}
+.product-grid .product-card[data-product="nebelo"] .product-logo-shell {
+  border-color:rgba(224,169,255,.62);background:#250755;
+}
+.product-grid .product-card[data-product="nebelo"] .product-logo-image {width:100%;height:100%;object-fit:contain;filter:none;transform:none}
+.nebelo-detail .detail-art {background:#220755;border-color:#7348bc;}
+.nebelo-detail .detail-art:after {background:linear-gradient(0deg,rgba(12,0,40,.50),transparent 30%)}
+.nebelo-detail .detail-photo {object-fit:contain;object-position:center;filter:none;background:#1e0651}
+.nebelo-detail .detail-art span {background:rgba(28,3,68,.85);color:#F8ECFF}
+.nebelo-detail .detail-brandmark {filter:none;box-shadow:0 9px 30px rgba(102,32,191,.3)}
+@media(max-width:620px){
+  .product-grid .product-card[data-product="nebelo"] .product-visual {object-fit:contain}
+  .nebelo-detail .detail-art {aspect-ratio:1/1;height:auto}
+}
+@media(prefers-reduced-motion:reduce){
+  .product-grid .product-card[data-product="nebelo"] .product-visual {transition:none!important;transform:none!important}
+}

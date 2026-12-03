@@ -1,0 +1,40 @@
+/* Halo rebrand v13: Code Collectives mint is retained globally; Halo has its own
+   blue-violet orbital ambient interface per the approved Halo brand board. */
+.product-card[data-product="halo"]{--product-color:#ae91ff!important;background:#100f28}
+.product-card[data-product="halo"] .product-visual{opacity:.96;filter:saturate(1.02)}
+.product-card[data-product="halo"] .product-scrim{background:linear-gradient(180deg,rgba(5,7,19,.10),rgba(7,5,20,.1) 37%,rgba(5,5,19,.92) 100%),linear-gradient(90deg,rgba(3,7,20,.2),transparent 72%)}
+.product-card[data-product="halo"] .product-mark{border-radius:0;width:54px;height:54px;object-fit:contain;filter:drop-shadow(0 0 13px rgba(152,123,255,.45))}
+.halo-preview{background:radial-gradient(ellipse at 67% 32%,rgba(140,102,255,.26),transparent 46%),linear-gradient(138deg,#10152d,#182754 36%,#231647 73%,#0b1028);border-color:rgba(177,150,255,.38)}
+.halo-preview[data-theme=light]{background:radial-gradient(ellipse at 67% 32%,rgba(186,171,255,.38),transparent 49%),linear-gradient(135deg,#a7cfe9,#d5d7fb 51%,#b7a5e3)}
+.halo-preview[data-theme=light] .halo-wallpaper{color:#131c40}
+.halo-preview[data-theme=light] .halo-glass{background:rgba(31,42,81,.15);color:#1b2044;border-color:rgba(71,65,149,.22)}
+.halo-preview[data-theme=light] .halo-glass span{color:#32396e}
+.halo-ambient-mark{position:absolute;right:11%;top:-10%;width:49%;height:69%;object-fit:contain;opacity:.8;pointer-events:none;animation:haloFloat 8s ease-in-out infinite}
+@keyframes haloFloat{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(9px) rotate(3deg)}}
+.halo-wallpaper{position:relative;z-index:1;padding-top:34px}
+.halo-wallpaper strong{max-width:290px;text-shadow:0 2px 25px rgba(7,8,30,.48)}
+.halo-glass{right:29px;top:105px;background:rgba(168,172,255,.13);border-color:rgba(223,210,255,.27);z-index:1}
+.halo-dock{z-index:2;bottom:20px;background:rgba(207,203,255,.19)}
+.halo-dock span{color:#142449;background:linear-gradient(140deg,#7ccfff,#9c8cff)}
+.halo-dock span:nth-child(2){background:linear-gradient(145deg,#8fa9ff,#bd90ff)}
+.halo-dock span:nth-child(3){background:linear-gradient(145deg,#bbadff,#8c8df5)}
+.halo-dock span:nth-child(4){background:linear-gradient(145deg,#a5daf4,#9a88e7)}
+.halo-dock span:nth-child(5){background:linear-gradient(145deg,#c9a6ff,#e8a9db)}
+.halo-dock span:nth-child(6){background:linear-gradient(145deg,#a6b0e9,#74d2ed)}
+.case-halo .case-copy h3{color:#d3c3ff}
+.case-halo .case-visual{background:#111128}
+@media(max-width:650px){.halo-ambient-mark{width:60%;right:2%;top:5%;height:55%}.halo-glass{right:16px;top:122px}}
+@media(prefers-reduced-motion:reduce){.halo-ambient-mark{animation:none!important}}
+
+/* Halo product-page presentation */
+body[style*="--accent:#a78bfa"] .detail-brandmark{border-radius:0;filter:drop-shadow(0 0 12px rgba(139,116,252,.33))}
+body[style*="--accent:#a78bfa"] .detail-art{background:linear-gradient(135deg,#080b1e,#1b1643);border-color:rgba(164,150,255,.25)}
+body[style*="--accent:#a78bfa"] .detail-photo{filter:none;object-fit:cover}
+body[style*="--accent:#a78bfa"] .detail-copy h1{color:#faf8ff}
+.halo-brand-story{display:grid;grid-template-columns:1fr .7fr;gap:clamp(28px,5vw,86px);align-items:center;padding:clamp(40px,7vw,95px) 0;border-bottom:1px solid rgba(176,161,251,.22)}
+.halo-brand-story h2{font-family:'Space Grotesk',system-ui;font-size:clamp(30px,4vw,57px);letter-spacing:-.055em;line-height:1.04;font-weight:650;color:#f4f0ff;max-width:600px}
+.halo-brand-story p{font:16px/1.65 Inter,system-ui;color:#b4b6ca;max-width:560px}
+.halo-brand-story .halo-note{font-size:12px;color:#a7a4bf}
+.halo-symbol-panel{min-height:320px;display:grid;place-items:center;background:radial-gradient(ellipse at 50% 45%,#37326a,#0d132c 65%,#0b1420);border:1px solid rgba(154,139,240,.22)}
+.halo-symbol-panel img{display:block;width:min(75%,340px);filter:drop-shadow(0 0 24px rgba(160,130,255,.35))}
+@media(max-width:760px){.halo-brand-story{grid-template-columns:1fr}.halo-symbol-panel{min-height:260px}}

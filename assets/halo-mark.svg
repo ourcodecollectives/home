@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" role="img" aria-label="Halo orbital ring and star mark">
+<defs>
+ <linearGradient id="ring" x1=".05" x2=".95" y1=".1" y2=".9" gradientUnits="objectBoundingBox"><stop offset="0" stop-color="#50dfff"/><stop offset=".30" stop-color="#89caff"/><stop offset=".59" stop-color="#8978ff"/><stop offset=".84" stop-color="#b68aff"/><stop offset="1" stop-color="#f09dff"/></linearGradient>
+ <linearGradient id="orbit" x1="0" x2="1" y1="0.6" y2="0.1"><stop offset="0" stop-color="#60daff" stop-opacity=".3"/><stop offset=".18" stop-color="#54caff"/><stop offset=".50" stop-color="#c9efff"/><stop offset=".82" stop-color="#c5a0ff"/><stop offset="1" stop-color="#a775ff" stop-opacity=".35"/></linearGradient>
+ <linearGradient id="shine" x1="0" x2=".9" y1="0" y2="1"><stop stop-color="white"/><stop offset=".56" stop-color="#ebf2ff"/><stop offset="1" stop-color="#a695ff"/></linearGradient>
+ <radialGradient id="glass"><stop stop-color="#afc9ff" stop-opacity=".07"/><stop offset=".65" stop-color="#7f8aff" stop-opacity=".06"/><stop offset="1" stop-color="#7977ef" stop-opacity=".17"/></radialGradient>
+ <filter id="glow" x="-70%" y="-70%" width="240%" height="240%"><feGaussianBlur stdDeviation="13"/></filter>
+ <filter id="star-glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="11"/></filter>
+</defs>
+<!-- Vector interpretation based on the approved Halo Brand System: orbital ring and four-point light star. -->
+<circle cx="300" cy="298" r="170" fill="url(#glass)"/>
+<circle cx="300" cy="298" r="154" fill="none" stroke="url(#ring)" stroke-width="58" opacity=".55" filter="url(#glow)"/>
+<circle cx="300" cy="298" r="154" fill="none" stroke="url(#ring)" stroke-width="52" opacity=".92"/>
+<circle cx="300" cy="298" r="123" fill="none" stroke="white" stroke-opacity=".30" stroke-width="2.6"/>
+<circle cx="300" cy="298" r="180" fill="none" stroke="#a6bbff" stroke-opacity=".22" stroke-width="2.2"/>
+<ellipse cx="300" cy="300" rx="257" ry="92" fill="none" stroke="url(#orbit)" stroke-width="10" transform="rotate(-17 300 300)" opacity=".56" filter="url(#glow)"/>
+<ellipse cx="300" cy="300" rx="257" ry="92" fill="none" stroke="url(#orbit)" stroke-width="5.5" transform="rotate(-17 300 300)"/>
+<path d="M300 238 Q312 286 356 298 Q313 309 300 358 Q289 313 244 298 Q287 288 300 238Z" fill="white" filter="url(#star-glow)" opacity=".9"/>
+<path d="M300 238 Q312 286 356 298 Q313 309 300 358 Q289 313 244 298 Q287 288 300 238Z" fill="url(#shine)"/>
+<circle cx="480" cy="236" r="5.5" fill="#ffddff" opacity=".86"/>
+</svg>

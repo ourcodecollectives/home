@@ -1,0 +1,25 @@
+/* V20 — owner-supplied original artwork. Full-bleed, uncropped logo squares. */
+.product-grid .product-card[data-logo-source="user-approved"] .product-logo-shell {
+  overflow:hidden;
+  background:transparent;
+  border:1px solid rgba(255,255,255,.17);
+  border-radius:19px;
+  box-shadow:0 10px 26px rgba(0,0,0,.38);
+  padding:0;
+}
+.product-grid .product-card[data-logo-source="user-approved"] .product-logo-image {
+  width:100%;height:100%;object-fit:contain;object-position:center;
+  transform:none!important;filter:none!important;padding:0;
+}
+.product-dialog .dialog-brandmark,.dialog-brandmark{
+  width:86px;height:86px;object-fit:contain;border-radius:18px;
+  box-shadow:0 9px 22px rgba(0,0,0,.23);display:block;margin:0 0 14px;
+}
+.detail-brandmark{width:96px;height:96px;object-fit:contain;border-radius:18px}
+@media(max-width:620px){
+  .product-grid .product-card[data-logo-source="user-approved"] .product-logo-shell {border-radius:16px}
+  .detail-brandmark{width:88px;height:88px;border-radius:16px}
+}
+@media(max-width:375px){
+  .product-grid .product-card[data-logo-source="user-approved"] .product-logo-shell {border-radius:14px}
+}

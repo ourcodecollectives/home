@@ -1,0 +1,30 @@
+/* V11.1 — source-backed service pricing / consistent editorial UI */
+.pricing-section{position:relative;padding-block:clamp(80px,9vw,135px);border-top:1px solid rgba(147,218,185,.18);border-bottom:1px solid rgba(147,218,185,.18);background:linear-gradient(180deg,#071315,#051012 78%);overflow:hidden}
+.pricing-section:before{content:"";position:absolute;left:-20%;top:15%;width:55%;height:70%;background:radial-gradient(ellipse,rgba(68,150,116,.07),transparent 68%);pointer-events:none}
+.pricing-section .section-heading{position:relative}.pricing-section .section-heading h2{max-width:870px}.pricing-section .section-intro{max-width:460px}
+.price-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;position:relative}
+.price-card{display:flex;flex-direction:column;gap:18px;background:#0b1a1b;border:1px solid rgba(169,221,192,.22);border-radius:15px;padding:clamp(20px,2.5vw,31px);min-height:350px;box-shadow:none;transition:background-color .24s,border-color .24s,transform .28s}
+.price-card:hover{background:#102321;border-color:rgba(147,234,183,.45);transform:translateY(-3px)}.price-card.featured{border-color:rgba(120,232,179,.65);background:#0f2420}
+.price-card .price-id{font:600 11px/1.5 'JetBrains Mono',monospace;letter-spacing:.08em;color:#8deac0}.price-card h3{font:700 clamp(25px,2.5vw,34px)/1.08 'Space Grotesk',sans-serif;letter-spacing:-.045em;margin:0;color:#f2fff8}
+.price-card p{color:#b9d1c4;font-size:14px;line-height:1.65;margin:0}.price-card .price-amount{display:flex;align-items:baseline;gap:12px;margin:0;white-space:nowrap}.price-card .price-amount strong{font:700 clamp(36px,3.45vw,51px)/1 'Space Grotesk',sans-serif;letter-spacing:-.055em;color:#f3fff8}.price-card .price-amount span{font:600 11px 'JetBrains Mono',monospace;color:#94b5a5}
+.price-card .price-inclusions{list-style:none;margin:0;padding:16px 0 0;border-top:1px solid rgba(151,210,183,.16);display:grid;gap:11px}.price-card .price-inclusions li{display:flex;gap:10px;font-size:13px;line-height:1.45;color:#d0e4d8}.price-card .price-inclusions li::before{content:"";display:block;width:6px;height:6px;background:#83e1b7;border-radius:50%;flex:none;margin-top:6px}
+.price-card .price-link{display:flex;align-items:center;justify-content:space-between;gap:15px;border-top:1px solid rgba(151,210,183,.14);margin-top:auto;padding-top:17px;color:#a3f5ca;text-decoration:none;font-weight:700;font-size:13px}.price-card .price-link:hover{text-decoration:underline;text-underline-offset:5px}
+.pricing-foot{margin:22px 0 0;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;color:#a9bfb4;font-size:13px;line-height:1.6}.pricing-foot a{color:#91ecc0;text-decoration:underline;text-underline-offset:4px}.pricing-foot strong{color:#e7f6ea;font-weight:600}
+/* Approved Habee imagery: original aspect ratio, intentional frame, no dead black bands */
+.case-habee .case-visual{isolation:isolate;padding:clamp(18px,3vw,36px);background:radial-gradient(circle at 73% 30%,rgba(244,196,70,.16),transparent 60%),linear-gradient(145deg,#0a3f30,#062019 58%,#071a1a);overflow:hidden;display:flex;align-items:center;justify-content:center}
+.case-habee .case-visual::before{content:"";position:absolute;inset:-25px;background:url('assets/story-habee-brand-board.webp') center/cover no-repeat;filter:blur(31px) saturate(.5);opacity:.24;transform:scale(1.1);pointer-events:none}
+.case-habee .case-visual img.real-artifact{display:block;position:relative;z-index:1;width:100%;height:auto;max-height:calc(100% - 64px);object-fit:contain;object-position:center;background:transparent;border:1px solid rgba(242,236,194,.25);border-radius:12px;box-shadow:0 26px 60px rgba(0,0,0,.37);transform:none!important}
+.case-habee .asset-tag,.case-habee .case-art-caption{z-index:2}
+@media(max-width:940px){.price-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.price-card:last-child{grid-column:1/-1}.price-card{min-height:310px}}
+@media(max-width:640px){.price-grid{grid-template-columns:1fr}.price-card:last-child{grid-column:auto}.price-card{min-height:unset;padding:23px}.pricing-section{padding-block:75px}.pricing-foot{font-size:12px}.case-habee .case-visual{min-height:280px;height:auto;padding:42px 13px 55px}.case-habee .case-visual img.real-artifact{max-height:none;width:100%;height:auto;border-radius:9px}.case-habee .asset-tag{top:10px;left:12px}.case-habee .case-art-caption{font-size:10px;bottom:9px;left:12px;right:12px;max-width:calc(100% - 24px);padding:7px 8px}}
+@media(prefers-reduced-motion:reduce){.price-card{transition:none}.price-card:hover{transform:none}}
+/* Pricing detail page */
+.rate-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin:42px 0}
+.rate-grid .price-card{min-height:360px}.rate-intro{max-width:760px;font-size:15px;line-height:1.75;color:#bfd8cc}
+.rate-notice{border:1px solid rgba(227,194,106,.4);border-left:3px solid #e5bd73;border-radius:8px;background:rgba(198,141,40,.07);padding:17px 20px;color:#e5d5af;font-size:13px;line-height:1.6;margin-top:32px}
+.rate-faq{max-width:940px}.rate-faq details{border-top:1px solid rgba(151,210,183,.24);padding:20px 0}.rate-faq details:last-child{border-bottom:1px solid rgba(151,210,183,.24)}.rate-faq summary{color:#e8f7ed;font-weight:650;cursor:pointer;padding-right:20px}.rate-faq p{color:#bcd1c5;line-height:1.7;font-size:14px;margin:13px 0 0}
+@media(max-width:950px){.rate-grid{grid-template-columns:1fr}.rate-grid .price-card{min-height:unset}}
+/* High-contrast pricing links inside legal-page content */
+.legal-content a.legal-button,.legal-content a.legal-button:visited{color:#07251a!important;text-decoration:none}
+.legal-content a.legal-button:hover,.legal-content a.legal-button:focus-visible{background:#b6f6d4;color:#062319!important}
+.case-study{scroll-margin-top:96px}
