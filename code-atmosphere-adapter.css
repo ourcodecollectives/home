@@ -1,0 +1,145 @@
+/* Code Collectives bridge to official Atmosphere semantic design tokens.
+   DO NOT override .at-control-center, .at-trigger, .at-panel or other SDK internals.
+   Official Atmosphere CSS must load before product CSS; this bridge loads last. */
+:root[data-at-product="code-collectives"] {
+  /* Code Collectives existing dark system. SDK supplies exact #10AD89 accent. */
+  --at-bg: #030b0d; --at-surface:#0c1d21; --at-surface-2:#142a2b;
+  --at-text:#f4f9f7; --at-muted:#b4cbc0; --at-border:rgba(143,211,187,.32);
+  --at-shadow:0 16px 46px rgba(0,0,0,.35);
+  --cc-at-surface-fill:100%; --cc-at-hover-duration:280ms;
+}
+/* Theme-controlled website values; section branding and photography remain intact. */
+:root[data-theme="dark"] {
+  --bg:#030b0d; --bg2:#071619; --surface:#0b1b1f; --surface-2:#10252a;
+  --ink:#f4f9f7; --muted:#abc0ba; --subtle:#749087;
+  --mint:#74e8b9; --mint2:#38c9a0; --line:rgba(139,218,196,.19);
+  --text:#f5faf7; --border:rgba(186,218,203,.19);
+  --legal-ink:#dcebe5; --legal-soft:#abc2b8; --legal-mint:#80e6b9;
+  --legal-line:rgba(144,208,178,.24);
+}
+:root[data-theme="light"] {
+  color-scheme:light;
+  --bg:#f5f7f6;--bg2:#e9f2ed;--surface:#fff;--surface-2:#eaf3ed;
+  --ink:#10251f;--muted:#3b5b4f;--subtle:#59776b;
+  --mint:#087653;--mint2:#00896c;--line:rgba(24,94,67,.2);
+  --text:#10251f;--border:rgba(24,94,67,.22);
+  --shadow:0 24px 65px rgba(21,63,49,.12);
+  --legal-ink:#142a22;--legal-soft:#4a685a;--legal-mint:#076c4b;
+  --legal-line:rgba(24,94,67,.19);
+  --at-bg:var(--bg);--at-surface:#fff;--at-surface-2:#e9f2ec;
+  --at-text:#13271e;--at-muted:#426354;--at-border:#bfd3c8;
+  --at-shadow:0 14px 36px rgba(19,67,50,.15);
+}
+:root[data-at-product="code-collectives"] body { background:var(--bg);color:var(--ink); }
+:root[data-at-product="code-collectives"] body.legal-page { background:var(--bg);color:var(--legal-ink); }
+/* Muted light variant of the same editorial brand, not a new aesthetic. */
+:root[data-theme="light"] .site-header,
+:root[data-theme="light"] .site-header.scrolled {
+  background:rgba(249,252,250,.94); border-bottom-color:var(--line);
+}
+:root[data-theme="light"] .site-nav a,
+:root[data-theme="light"] .detail-header nav,
+:root[data-theme="light"] .legal-header nav a {color:#36584a;}
+:root[data-theme="light"] .site-nav a:hover,
+:root[data-theme="light"] .detail-header nav a:hover {color:#087653;}
+:root[data-theme="light"] .site-header .icon-button,
+:root[data-theme="light"] .nav-search { background:#f1f8f4;color:#123024;border-color:var(--line); }
+:root[data-theme="light"] .header-cta,
+:root[data-theme="light"] .detail-contact,
+:root[data-theme="light"] .legal-button {background:#10ad89;color:#06251a;}
+:root[data-theme="light"] :is(.product-section,.inside-section,.stories-section,.principles-section,.pricing-section,.process-section) {
+  background:var(--bg);color:var(--ink);border-color:var(--line);
+}
+:root[data-theme="light"] .hello-story,
+:root[data-theme="light"] .hello-stage {background:linear-gradient(180deg,#f1f8f4,#e8f2ee);color:var(--ink);}
+:root[data-theme="light"] .hello-stage::after {background:linear-gradient(90deg,#f1f8f4,transparent 19%,transparent 83%,#f1f8f4);}
+/* Preserve the original dark terminal island and hero photography. */
+:root[data-theme="light"] .hello-terminal {color:#f3fbf7;}
+:root[data-theme="light"] .story-scroll-hint,
+:root[data-theme="light"] .intro-controls {color:#335c4a;}
+:root[data-theme="light"] :is(.section-intro,.case-copy p,.detail-description,.detail-facts p,.detail-evidence p,.rate-intro) {color:#466356;}
+:root[data-theme="light"] :is(.case-notes,.case-note,.detail-facts,.detail-evidence,.inquiry-steps) {border-color:var(--line);}
+:root[data-theme="light"] .contact-section {background:linear-gradient(125deg,#e6f2e9,#f5faf6 65%,#e1eee6);color:var(--ink);}
+:root[data-theme="light"] .contact-form-wrap,
+:root[data-theme="light"] .lab-frame,
+:root[data-theme="light"] .price-card,
+:root[data-theme="light"] .legal-aside,
+:root[data-theme="light"] .legal-card,
+:root[data-theme="light"] .filter-panel {background:#fff;color:var(--ink);border-color:var(--line);box-shadow:var(--shadow);}
+:root[data-theme="light"] .price-card:hover,
+:root[data-theme="light"] .price-card.featured {background:#e9f5ee;border-color:#6abca0;}
+:root[data-theme="light"] :is(.price-card h3,.price-card .price-amount,.pricing-foot strong,.legal-logo,.legal-hero h1,.legal-content h2,.legal-content h3,.legal-card h3,.legal-aside h2,.detail-copy h1,.detail-facts h2) {color:#112b21;}
+:root[data-theme="light"] :is(.price-card p,.pricing-foot,.rate-faq p,.rate-intro,.legal-content p,.legal-content li,.legal-card p,.legal-aside p,.legal-hero>p,.legal-footer,.legal-footer small,.detail-description) {color:#405e50;}
+:root[data-theme="light"] :is(.price-card .price-id,.pricing-foot a,.price-link,.legal-content a,.legal-aside a) {color:#087653;}
+:root[data-theme="light"] .detail-header {background:#f5f7f6f0;border-bottom-color:var(--line);}
+:root[data-theme="light"] .detail-art,
+:root[data-theme="light"] .detail-evidence-visual {background:#e7f0e9;}
+:root[data-theme="light"] .detail-header nav a,
+:root[data-theme="light"] .detail-footer {color:#3e5d4d;}
+:root[data-theme="light"] .legal-draft {color:#67410d;background:#fff8e9;}
+:root[data-theme="light"] .legal-logo {color:#112b21;}
+:root[data-theme="light"] .legal-content a.legal-button {color:#06361f!important;}
+:root[data-theme="light"] .rate-faq summary {color:#153d2d;}
+:root[data-theme="light"] .rate-notice {color:#755014;background:#fff8e9;}
+:root[data-theme="light"] .commercial-contact-inner .form-field label {color:#234235;}
+:root[data-theme="light"] .commercial-contact-inner :is(input:not([type=checkbox]),textarea,select) {color:#143327;background:#f2f8f3;border-color:#b8d0c2;}
+:root[data-theme="light"] .commercial-contact-inner .form-field .optional,
+:root[data-theme="light"] .commercial-contact-inner .field-hint {color:#587767;}
+:root[data-theme="light"] .commercial-contact-inner .copy-secondary {color:#163628;border-color:#a9cbb7;}
+:root[data-theme="light"] .contact-identity-link,
+:root[data-theme="light"] .contact-identity-link a,
+:root[data-theme="light"] .contact-form-wrap .consent a,
+:root[data-theme="light"] .footer-legal a {color:#1f6f4d!important;}
+/* Allow the official SDK background layer through otherwise opaque host sections
+   only after a user explicitly chooses a non-original background. */
+:root[data-at-host-background="true"] body {background:transparent;}
+:root[data-at-host-background="true"] main {position:relative;z-index:1;}
+:root[data-at-host-background="true"] :is(.product-section,.inside-section,.stories-section,.principles-section,.pricing-section,.process-section,.contact-section,.hello-story,.hello-stage) {
+  background:color-mix(in srgb,var(--at-bg) 79%,transparent);
+}
+:root[data-at-host-background="true"] body.legal-page {background:transparent;}
+/* Site-owned surface styling responds to the official controls without altering
+   the SDK control center, which retains its own original CSS and geometry. */
+:root[data-at-host-customized="true"] :is(.price-card,.artifact-panel,.contact-form-wrap,.lab-frame,.legal-card,.legal-aside,.detail-evidence-visual) {
+  background:color-mix(in srgb,var(--at-surface) var(--cc-at-surface-fill),transparent);
+  backdrop-filter:blur(var(--at-blur));-webkit-backdrop-filter:blur(var(--at-blur));
+  border-radius:var(--at-radius);
+}
+:root[data-at-elevation="raised"] :is(.price-card,.artifact-panel,.contact-form-wrap,.legal-card,.detail-evidence-visual) {box-shadow:var(--at-shadow);}
+:root[data-at-elevation="flat"] :is(.price-card,.artifact-panel,.contact-form-wrap,.legal-card,.detail-evidence-visual) {box-shadow:none;}
+:root[data-at-host-density="compact"] :is(.price-card,.contact-form-wrap,.legal-card) {padding:clamp(15px,2vw,23px);gap:12px;}
+:root[data-at-host-density="spacious"] :is(.price-card,.contact-form-wrap,.legal-card) {padding:clamp(24px,3.2vw,42px);gap:22px;}
+:root[data-at-host-text-scale="true"] :is(.section-intro,.case-copy p,.price-card p,.legal-content p,.legal-content li,.detail-description,.rate-intro,.form-fine) {font-size:calc(15px * var(--at-font-scale));}
+/* Accessibility and performance are applied to site effects, not decorative-only UI. */
+:root[data-at-reading="true"] :is(.case-copy p,.detail-description,.legal-content p,.rate-intro,.contact-copy p) {line-height:1.85;}
+:root[data-at-contrast="true"] :is(.price-card,.contact-form-wrap,.artifact-panel) {border-width:2px;}
+:root[data-at-static="true"] :is(.code-rain,.star-field,.product-visual,.identity-mark,.contact-orb,.tc-access) {animation:none!important;transition-duration:0ms!important;}
+:root[data-at-static="true"] .code-rain {opacity:0!important;}
+:root[data-at-static="true"] :is(.product-card,.price-card):hover {transform:none!important;}
+:root[data-at-static="true"] :is(.tc-access__pill,.tc-access__label) {transition:none!important;animation:none!important;}
+:root[data-at-host-appearance="light"][data-at-contrast="true"] {--bg:#fff;--ink:#000;--muted:#141414;--line:#222;}
+:root[data-at-host-appearance="dark"][data-at-contrast="true"] {--bg:#000;--ink:#fff;--muted:#f0f0f0;--line:#ddd;}
+/* Website-owned cards retain responsiveness and receive only opt-in motion. */
+:root[data-at-host-speed="true"] :is(.product-visual,.price-card,.site-header,.tc-access__pill) {transition-duration:var(--cc-at-hover-duration);}
+/* Atmosphere launcher and universal membership access stay in opposite corners. */
+:root[data-at-product="code-collectives"] .at-shell {z-index:500;}
+@media(max-width:620px) {
+  :root:has(.at-panel[data-open="true"]) .tc-access {opacity:0;visibility:hidden;pointer-events:none;}
+}
+@media(prefers-reduced-motion:reduce) {
+  :root[data-at-product="code-collectives"] :is(.at-shell,.tc-access,.price-card,.product-visual) {animation:none!important;transition:none!important;}
+}
+
+/* The intro controls occupied Atmosphere's bottom-left launcher position.
+   Reserve a distinct row while the launcher is closed. While the settings card
+   is expanded, keep the nonessential skip/step strip clear of the panel. */
+:root[data-at-product="code-collectives"] .hello-stage .intro-controls {
+  bottom:calc(94px + env(safe-area-inset-bottom,0px));
+  transition:opacity 180ms ease, visibility 180ms ease;
+}
+:root:has(.at-panel[data-open="true"]) .hello-stage .intro-controls {
+  opacity:0; visibility:hidden;pointer-events:none;
+}
+@media (max-width:480px) {
+  :root[data-at-product="code-collectives"] .hello-stage .intro-controls {bottom:calc(87px + env(safe-area-inset-bottom,0px));}
+}

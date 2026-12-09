@@ -1,0 +1,16 @@
+/* V15 inquiry states — additive polish; existing product/studio design unchanged. */
+.delivery-mode{font-size:12px;line-height:1.65;color:#bddbca;margin:0 0 12px}
+#contactMessage{scroll-margin-top:110px}
+#messageCount{display:inline-block;white-space:nowrap;color:#9fc9b4;font:500 11px/1.6 'JetBrains Mono',monospace;letter-spacing:0;margin-left:8px}
+#contactForm[data-sending] #sendInquiry{position:relative;cursor:progress;opacity:.79}
+#contactForm #sendInquiry[aria-busy=true] svg{opacity:.2}
+#contactForm #sendInquiry[aria-busy=true]:after{content:'';position:absolute;right:23px;width:15px;height:15px;border:2px solid rgba(7,16,24,.25);border-top-color:#071018;border-radius:50%;animation:inquiry-spin .75s linear infinite}
+#contactForm .form-status{margin-block:4px 1px;max-width:66ch}
+#contactForm .form-status:not(:empty){padding:10px 12px;border-left:2px solid #77c7a7;background:rgba(135,232,191,.055);border-radius:0 7px 7px 0}
+#contactForm .form-status.error:not(:empty){border-left-color:#ffc0b4;background:rgba(255,139,128,.08)}
+#contactForm .form-status.success:not(:empty){border-left-color:#89dfb3;background:rgba(137,223,179,.08)}
+#contactForm .brief-fallback{display:block;margin-top:7px}
+#contactForm button:focus-visible,#contactForm a:focus-visible{outline:2px solid #8fe8bd;outline-offset:3px}
+@keyframes inquiry-spin{to{transform:rotate(360deg)}}
+@media (max-width:620px){#messageCount{display:block;margin:4px 0 0}#contactForm .form-status{font-size:13px;line-height:1.65}#contactForm .form-head{gap:9px;flex-wrap:wrap}}
+@media (prefers-reduced-motion:reduce){#contactForm #sendInquiry[aria-busy=true]:after{animation:none}}

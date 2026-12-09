@@ -1,0 +1,171 @@
+/* Code Collectives V12 — editorial refinement
+   One dramatic introduction; the rest of the site should prove the work.
+   All original brand assets and private-build statuses are preserved. */
+:root{--bg:#050e0f;--bg2:#081415;--surface:#0b181a;--line:rgba(192,222,210,.18);--mint:#85e3bc;--shadow:0 17px 38px rgba(0,0,0,.26)}
+body{background:#050e0f}
+.site-header{background:rgba(3,13,14,.91);border-bottom:1px solid rgba(213,231,221,.10);box-shadow:none}
+.section-wrap{max-width:1360px}
+.eyebrow{font-size:11px;letter-spacing:.14em;color:#99beaf}
+.section-heading{gap:clamp(28px,8vw,130px);margin-bottom:34px}
+.section-heading h2{font-weight:650;letter-spacing:-.062em;line-height:1.045;font-size:clamp(38px,5vw,75px)}
+.section-heading h2 em{color:#83d9b4}
+.section-intro{font-size:16px;line-height:1.66;color:#bbccc3}
+.section-intro p{line-height:1.65}
+.section-intro span{color:#93a9a0;font-size:12px}
+.button.primary,.header-cta{box-shadow:none}
+.button:hover,.header-cta:hover{filter:none;box-shadow:none;transform:translateY(-1px)}
+
+/* Photography: no colored borders, glass cards or permanent luminous overlays. */
+.product-section{background:#071213;border-top:1px solid rgba(210,230,216,.10);padding-top:clamp(90px,10vw,145px);padding-bottom:clamp(95px,10vw,140px)}
+.product-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px;grid-auto-flow:row dense}
+.product-card,.product-card.featured-card{grid-column:span 3;position:relative;min-height:310px;padding:18px;border:none;border-radius:4px;background:#101c1c;box-shadow:none;transform:none;outline-offset:4px}
+.product-card.featured-card{grid-column:span 6;min-height:435px;padding:25px}
+.product-card:after{content:"";position:absolute;left:0;bottom:0;width:100%;height:3px;background:var(--product-color);opacity:0;z-index:3;transition:opacity .25s ease}
+.product-card:hover:after,.product-card:focus-visible:after{opacity:.92}
+.product-card:hover,.product-card:focus-visible,.product-card.featured-card:hover{border:none;box-shadow:none;transform:none}
+.product-card .product-visual,.product-visual{filter:saturate(.72) contrast(.96) brightness(.94);opacity:1;object-position:center 47%;transition:filter .5s ease,transform .6s cubic-bezier(.22,.8,.2,1)}
+.product-card:hover .product-visual,.product-card:focus-visible .product-visual{transform:scale(1.025);filter:saturate(.91) contrast(1) brightness(1.01)}
+.product-card .product-scrim,.product-scrim{background:linear-gradient(to bottom,rgba(4,13,14,.22) 0%,rgba(4,13,14,0) 32%,rgba(4,13,14,.15) 54%,rgba(1,9,11,.83) 100%)}
+.product-top>span:first-child{font-size:10px;font-weight:600;letter-spacing:.07em;color:#f2f8f4;text-shadow:0 1px 5px rgba(0,0,0,.5)}
+.product-bottom{gap:6px}
+.product-identity>strong{letter-spacing:-.055em;text-shadow:0 2px 12px rgba(0,0,0,.22)}
+.product-tag{font-size:13px;color:#e4eee8;line-height:1.45}
+.product-arrow{border-radius:50%;background:rgba(5,15,15,.24);border:1px solid rgba(230,244,231,.45);box-shadow:none}
+.product-card:hover .product-arrow,.product-card:focus-visible .product-arrow{background:#dff7e7;color:#071917;border-color:#dff7e7}
+.product-mark{filter:drop-shadow(0 2px 7px rgba(0,0,0,.25))}
+.product-footnote{font-size:13px;line-height:1.6;color:#9caea3;max-width:810px;margin-top:31px}
+.filter-panel{margin-bottom:24px}
+.filter-chips{gap:5px}
+.chip{border-radius:5px;background:transparent;border-color:rgba(211,230,218,.23);font-weight:600;padding-inline:17px;min-height:44px}
+.chip.active{background:#a5e8c8;border-color:#a5e8c8}
+.filter-result{color:#a4b8ab}
+
+/* Interaction studies as working lab samples, not a wall of glowing widgets. */
+.inside-section{background:#050f10;border-top:1px solid rgba(213,231,217,.1)}
+.lab-frame{background:#0b1719;border:1px solid rgba(213,231,217,.16);border-radius:5px;box-shadow:none}
+.lab-frame:before{display:none}
+.lab-tabs button{border-radius:3px;background:transparent}
+.lab-copy h3{letter-spacing:-.055em}
+
+/* Story format: each case study is a source-backed editorial spread, not an AI promo card. */
+.stories-section{background:#081314}
+.stories-section .section-heading{margin-bottom:47px}
+.case-study,.case-study:nth-of-type(even){display:grid;grid-template-columns:minmax(0,1.03fr) minmax(0,.97fr);border:0;border-top:1px solid rgba(207,232,216,.25);border-radius:0;box-shadow:none;background:transparent;min-height:0;margin:0;padding:52px 0 62px;gap:clamp(30px,5.7vw,86px);overflow:visible}
+.case-study:last-of-type{border-bottom:1px solid rgba(207,232,216,.25)}
+.case-study:nth-of-type(even) .case-visual{order:2}
+.case-visual{min-height:0;display:flex;flex-direction:column;align-items:stretch;justify-content:center;overflow:visible;position:relative;padding:18px 18px 16px;background:#0d1d1e;border:1px solid rgba(207,232,216,.16)}
+.case-visual:after{display:none}
+.case-visual img,.case-visual .real-artifact{width:100%;height:auto;max-height:520px;object-fit:contain!important;object-position:center!important;filter:none;order:1;box-shadow:none}
+.case-study:hover .case-visual img{transform:none}
+.asset-tag{position:static;order:0;z-index:1;padding:0 0 13px;border:0;border-radius:0;background:none;color:#a4c7b6;letter-spacing:.095em;font:600 10px/1.4 'JetBrains Mono',monospace;align-self:flex-start}
+.case-art-caption{position:static!important;order:2;margin:12px 0 0;padding:0!important;border:0!important;background:none!important;color:#a1b5a9!important;font:500 12px/1.5 Inter,Arial,sans-serif!important}
+.case-copy{padding:0;justify-content:center;align-items:stretch;max-width:565px}
+.case-number{font-size:11px;letter-spacing:.1em;color:#9ec9b3;margin-bottom:12px}
+.case-copy h3{font-size:clamp(48px,6vw,80px);line-height:.93;letter-spacing:-.068em;margin-bottom:18px}
+.case-lead{font-size:clamp(19px,2.2vw,27px);line-height:1.34;color:#e4efe9;font-weight:500;margin-bottom:19px}
+.case-notes{display:flex;flex-direction:column;gap:0}
+.case-proof{margin:0 0 23px;padding:13px 0 13px 16px;border-left:2px solid #83d8ae;color:#b8cec1;font-size:13px;line-height:1.62}
+.case-proof span{display:block;font:600 10px 'JetBrains Mono',monospace;letter-spacing:.08em;color:#a8e5c5;margin-bottom:8px}
+.case-note{display:grid;grid-template-columns:118px minmax(0,1fr);gap:22px;border-top:1px solid rgba(210,228,215,.16);padding:13px 0;align-items:start}
+.case-note span{color:#90bba8;font:600 10px/1.5 'JetBrains Mono',monospace;letter-spacing:.03em}
+.case-note p{font-size:14px;line-height:1.6;color:#d8e4dc;margin:0}
+.case-status{font-size:12px;color:#a1b6aa;margin:15px 0 6px}
+.case-copy .text-button{align-self:flex-start;min-height:44px;border-radius:2px;border-bottom:1px solid #a8e9c9;color:#d9ffeb;margin-top:10px}
+
+/* Neutral, printed-paper studio note intentionally breaks the pattern of dark cards. */
+.principles-section{padding-top:clamp(70px,8vw,110px);padding-bottom:clamp(80px,10vw,130px);background:#050e0f}
+.studio-note-panel{background:#e7ebe3;color:#10231e;border-radius:2px;padding:clamp(28px,5.7vw,82px);box-shadow:none}
+.studio-note-panel .eyebrow{color:#2d7057}
+.studio-note-layout{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(30px,6vw,95px);margin:45px 0 clamp(65px,6vw,95px)}
+.studio-overline{font:600 11px/1.5 'JetBrains Mono',monospace;color:#5a7669;letter-spacing:.09em}
+.studio-note-head h2{font-size:clamp(48px,5.7vw,91px);line-height:.99;letter-spacing:-.065em;font-weight:650;margin:17px 0 0}
+.studio-note-head h2 em{font-style:normal;color:#267b58}
+.studio-note-lede{font-size:clamp(22px,2.2vw,29px)!important;line-height:1.42!important;letter-spacing:-.025em;color:#143427!important;font-weight:600!important;margin:0 0 20px}
+.studio-note-prose>p:not(.studio-note-lede){font-size:16px;line-height:1.75;color:#486256}
+.studio-note-link{display:inline-flex;align-items:center;gap:10px;border-bottom:1px solid #216749;padding:13px 0 8px;margin-top:12px;font-size:14px;color:#125037;font-weight:700}
+.studio-note-link .icon{width:17px;height:17px}
+.studio-fieldnotes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:23px;border-top:1px solid rgba(27,78,55,.35);padding-top:27px}
+.studio-fieldnotes>div{border-right:1px solid rgba(27,78,55,.22);padding-right:23px}
+.studio-fieldnotes>div:last-child{border-right:0}
+.studio-fieldnotes span{font:600 11px 'JetBrains Mono',monospace;color:#347156}
+.studio-fieldnotes p{margin:10px 0 0;font-size:17px;line-height:1.45;letter-spacing:-.02em;font-weight:600;color:#173a2b}
+.studio-fieldnotes i{font-style:italic}
+
+/* Service prices: informational, less SaaS-template-like. */
+.pricing-section{background:#091516;padding-top:clamp(90px,9vw,130px);padding-bottom:clamp(90px,9vw,130px)}
+.price-grid{gap:0;border-top:1px solid rgba(199,220,207,.28)}
+.price-card,.price-card.featured{border:0;border-right:1px solid rgba(199,220,207,.19);border-radius:0;background:transparent;box-shadow:none;padding:32px clamp(20px,2.5vw,37px)}
+.price-card:first-child{padding-left:0}
+.price-card:last-child{border-right:0}
+.price-card.featured:before,.price-card.featured:after{box-shadow:none}
+.price-card:hover{transform:none;box-shadow:none}
+.price-amount{letter-spacing:-.07em}
+.price-link{border-radius:3px;box-shadow:none}
+.pricing-foot{border-radius:0;background:none;box-shadow:none}
+
+/* Contact and footer: reduce decorative technology tropes. */
+.contact-section{background:#061213}
+.contact-orb{display:none}
+.contact-form-wrap{background:#0b1b1b;box-shadow:none;border-radius:5px;border-color:rgba(199,224,210,.24)}
+.contact-copy h2{letter-spacing:-.06em}
+.site-footer{border-top:1px solid rgba(210,230,219,.18)}
+
+/* Clean scroll reveals, no exaggerated perspective or glass motion. */
+.motion-ready .scroll-reveal{transition-duration:.7s;transition-timing-function:cubic-bezier(.2,.73,.3,1)}
+
+@media(max-width:1100px){
+ .product-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .product-card{grid-column:span 2}
+ .product-card.featured-card{grid-column:span 3;min-height:360px}
+ .case-study,.case-study:nth-of-type(even){gap:28px}
+ .case-visual{padding:12px}
+ .case-note{grid-template-columns:98px minmax(0,1fr);gap:14px}
+}
+@media(max-width:760px){
+ .section-heading h2{font-size:clamp(36px,7.5vw,62px)}
+ .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+ .product-card{grid-column:span 1;min-height:250px}
+ .product-card.featured-card{grid-column:span 2;min-height:335px}
+ .case-study,.case-study:nth-of-type(even){display:flex;flex-direction:column;gap:24px;padding:37px 0 45px}
+ .case-study:nth-of-type(even) .case-visual{order:0}
+ .case-visual{min-height:0}
+ .case-visual img{max-height:460px}
+ .case-copy{max-width:none}
+ .studio-note-layout{grid-template-columns:1fr;gap:25px;margin:38px 0 45px}
+ .studio-note-head h2{font-size:clamp(44px,8vw,72px)}
+ .studio-fieldnotes{grid-template-columns:1fr;gap:0}
+ .studio-fieldnotes>div{border-right:0;border-bottom:1px solid rgba(27,78,55,.19);padding:17px 0}
+ .studio-fieldnotes>div:last-child{border-bottom:0}
+ .price-grid{display:flex;flex-direction:column}
+ .price-card,.price-card.featured{border-right:0;border-bottom:1px solid rgba(199,220,207,.19);padding:25px 0}
+ .price-card:last-child{border-bottom:0}
+}
+@media(max-width:440px){
+ .product-section{padding-top:65px}
+ .product-grid{gap:9px}
+ .product-card{min-height:208px;padding:12px}
+ .product-card.featured-card{min-height:290px;padding:16px}
+ .product-card:not(.featured-card) .product-top>span:first-child{font-size:9px}
+ .product-card:not(.featured-card) .product-tag{display:none}
+ .product-card .product-identity>strong{font-size:clamp(17px,4.5vw,24px)}
+ .product-card.featured-card .product-identity>strong{font-size:clamp(26px,8vw,43px)}
+ .case-visual{padding:12px}
+ .case-note{grid-template-columns:1fr;gap:5px;padding:12px 0}
+ .case-note span{font-size:10px}
+ .case-note p{font-size:14px}
+ .studio-note-panel{padding:28px 23px}
+ .studio-note-lede{font-size:21px!important}
+ .studio-fieldnotes p{font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){
+ .product-card .product-visual,.product-card:hover .product-visual,.case-study:hover .case-visual img{transition:none!important;transform:none!important}
+}
+/* Keep product indexing readable without tiny multi-line labels on small cards. */
+.product-top .product-meta{display:inline-flex;align-items:center;flex-wrap:wrap;gap:8px}
+.product-top .product-number{color:#edf7f0;font-weight:700}
+.product-top .product-category{color:#d3dfd6;font-weight:600}
+@media(max-width:440px){
+ .product-card:not(.featured-card) .product-category{display:none}
+ .product-card:not(.featured-card) .product-number{font-size:11px}
+ .product-card.featured-card .product-category{font-size:10px}
+}

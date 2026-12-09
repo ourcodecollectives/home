@@ -1,0 +1,75 @@
+/* V16 / Logo-accurate product index — source-derived artwork only. */
+.product-grid .product-card{--brand-size:64px}
+.product-grid .product-card.featured-card{--brand-size:80px}
+.product-grid .product-card .product-bottom{position:relative;z-index:1;gap:9px}
+.product-grid .product-card .product-identity{
+  display:flex;align-items:center;gap:12px;min-height:var(--brand-size);max-width:100%;
+  text-align:left;isolation:isolate
+}
+.product-grid .product-card .product-logo-shell{
+  flex:none;width:var(--brand-size);height:var(--brand-size);
+  display:grid;place-items:center;overflow:hidden;
+  border:1px solid rgba(255,255,255,.26);
+  border-radius:clamp(12px,1.2vw,16px);
+  background:rgba(250,252,249,.96);
+  box-shadow:0 8px 24px rgba(0,0,0,.28),0 1px 0 rgba(255,255,255,.2) inset;
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+}
+.product-grid .product-card .product-logo-image{
+  display:block;width:100%;height:100%;object-fit:contain;
+  filter:none!important;box-shadow:none!important;border:0!important;
+  border-radius:0!important;transform:none!important
+}
+.product-grid .product-card[data-product="halo"] .product-logo-shell{
+  background:rgba(15,19,50,.7);border-color:rgba(171,156,255,.4)
+}
+.product-grid .product-card[data-product="naknak"] .product-logo-shell{background:#e32216}
+.product-grid .product-card[data-product="pallo"] .product-logo-shell{background:#f5f6f7}
+.product-grid .product-card[data-product="habee"] .product-logo-shell{background:#fbf6ea}
+.product-grid .product-card[data-product="spectrum"] .product-logo-shell{background:#f5f8f5}
+.product-grid .product-card[data-product="mylittleone"] .product-logo-shell{background:#fffdf8}
+.product-grid .product-card .product-identity>strong,
+.product-grid .product-card:not(.featured-card) .product-identity>strong{
+   font-size:clamp(19px,2.06vw,28px);font-weight:720;line-height:1.07;
+   letter-spacing:-.045em;text-shadow:0 2px 12px rgba(0,0,0,.75);
+   min-width:0;overflow-wrap:normal;word-break:normal
+}
+.product-grid .product-card.featured-card .product-identity>strong{font-size:clamp(28px,2.7vw,40px)}
+.product-grid .product-card[data-long-brand] .product-identity>strong{font-size:clamp(16px,1.6vw,21px);letter-spacing:-.035em}
+.product-grid .product-card .product-identity.type-only{min-height:var(--brand-size);align-items:end}
+.product-grid .product-card .product-identity.type-only>strong{
+  font-size:clamp(26px,2.4vw,36px)
+}
+.product-grid .product-card.featured-card .product-identity.type-only>strong{font-size:clamp(36px,4vw,49px)}
+/* Restore a readable quiet zone behind the complete logo lockup. */
+.product-grid .product-card .product-scrim{
+ background:linear-gradient(180deg,rgba(3,10,12,.3),transparent 20%,rgba(2,10,12,.43) 41%,rgba(2,10,12,.98) 100%),linear-gradient(90deg,rgba(3,10,12,.24),transparent 72%)
+}
+.product-grid .product-card:focus-visible{outline:2px solid #8fe8bd;outline-offset:4px}
+@media(max-width:1100px){
+  .product-grid .product-card{--brand-size:54px}
+  .product-grid .product-card.featured-card{--brand-size:74px}
+  .product-grid .product-card .product-identity{gap:10px}
+}
+@media(max-width:640px){
+ .product-grid .product-card{--brand-size:37px}
+ .product-grid .product-card.featured-card{--brand-size:55px}
+ .product-grid .product-card .product-identity{gap:7px}
+ .product-grid .product-card .product-logo-shell{border-radius:9px}
+ .product-grid .product-card .product-identity>strong,
+ .product-grid .product-card:not(.featured-card) .product-identity>strong{font-size:clamp(16px,4.1vw,21px);line-height:1.08}
+ .product-grid .product-card.featured-card .product-identity>strong{font-size:clamp(26px,6.6vw,34px)}
+ .product-grid .product-card[data-long-brand] .product-identity>strong{font-size:clamp(13px,3.55vw,17px)}
+ .product-grid .product-card .product-identity.type-only>strong{font-size:clamp(19px,5vw,25px)}
+ .product-grid .product-card.featured-card .product-identity.type-only>strong{font-size:clamp(30px,7vw,39px)}
+ .product-grid .product-card .product-identity.type-only{min-height:40px}
+ .product-grid .product-card .product-tag{font-size:11.5px;line-height:1.36}
+}
+@media(max-width:375px){
+ .product-grid .product-card{--brand-size:32px}
+ .product-grid .product-card .product-identity>strong,
+ .product-grid .product-card:not(.featured-card) .product-identity>strong{font-size:15px}
+ .product-grid .product-card[data-long-brand] .product-identity>strong{font-size:12px}
+ .product-grid .product-card .product-identity{gap:6px}
+}
+@media(prefers-reduced-motion:reduce){.product-grid .product-card .product-logo-shell{transition:none}}
