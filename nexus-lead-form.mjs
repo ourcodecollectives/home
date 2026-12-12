@@ -37,6 +37,16 @@ function bindInquiry(form){
   const consent=form.elements.namedItem(config.fields.consent);
   if(!consent)throw Error('The inquiry consent control is missing. Please contact the team.');
   consent.required=true;
+  const consentLabel=consent.labels?.[0];
+  if(!consentLabel)throw Error('The inquiry consent label is missing. Please contact the team.');
+  const notice=document.createElement('a');
+  notice.href=config.privacyNoticeUrl;
+  notice.target='_blank';
+  notice.rel='noopener noreferrer';
+  notice.textContent='Website Inquiry Privacy Notice';
+  const consentText=document.createElement('span');
+  consentText.append('I agree that Our Collectives may use my details to respond to this inquiry. Read the ',notice,'.');
+  consentLabel.replaceChildren(consent,consentText);
   const guard=form.querySelector('[data-nexus-fields]');if(guard)guard.disabled=false;
   const setup=form.querySelector('.nexus-setup-status');if(setup)setup.remove();
   for(const selector of config.legacyNoticeSelectors||[]){const notice=form.querySelector(selector);if(notice)notice.textContent='Send your inquiry securely to the Collective team through Nexus.';}
