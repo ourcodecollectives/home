@@ -1,6 +1,6 @@
 // Public configuration. Never add private keys here.
 export default {
-  "enabled": false,
+  "enabled": true,
   "privacyNoticeUrl": "https://ourcollectives.github.io/home/inquiry-privacy.html",
   "websiteId": "7a269ad4-e005-4310-8bde-1e9ee9c8108e",
   "websiteOrigin": "https://ourcodecollectives.github.io",
