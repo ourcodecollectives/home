@@ -117,3 +117,10 @@
 :root[data-theme="light"] .service-results .price-card .price-inclusions li {color:#315b49}
 :root[data-theme="light"] .service-finder :is(.finder-option,.finder-secondary):focus-visible,
 :root[data-theme="light"] .header-nexus:focus-visible {outline-color:#087653}
+/* Pricing is a navigational destination, not a decorative reveal. Keep its
+   heading readable during long anchor jumps and clear of the fixed pill. */
+#pricing {scroll-margin-top:12px}
+#pricing .section-heading.scroll-reveal,#pricing .section-heading[data-at-reveal] {
+  opacity:1!important;transform:none!important;animation:none!important;transition:none!important
+}
+.service-results .price-link {scroll-margin-block:94px}
